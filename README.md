@@ -8,7 +8,7 @@
 
 # Merhaba, ben Berfin 👋
 
-Balıkesir Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Yapay zeka ve makine öğrenmesine alanlarına ilgi duyuyorum, çalışmalarımı bu doğrultuda gerçekleştiriyorum.
+Balıkesir Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Yapay zekâ ve makine öğrenmesiyle ilgileniyorum. Bu alanlarda öğrendiklerimi projelerimde uyguluyorum.
 
 -  Yapay zeka, makine öğrenmesi ve özellikle derin öğrenme üzerine çalışıyorum. Son dönemde diffusion modelleri ve görüntü işleme üzerine yoğunlaşıyorum.
 -  Python başta olmak üzere farklı programlama dilleri ve teknolojilerle projeler geliştiriyor, öğrendiklerimi uygulayarak ilerliyorum.
