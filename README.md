@@ -17,6 +17,10 @@ Balıkesir Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Ya
 
 ![neural network banner](https://raw.githubusercontent.com/berfinhazar/berfinhazar/refs/heads/main/assets/neural-network.svg)
 
+## Seçili Projeler
+
+- [Spotify Clone](https://github.com/berfinhazar/Spotify-Clone) — Django API ve React arayüzüyle müzik oynatma, favoriler ve çalma listeleri.
+
 ##  Diller & Teknolojiler
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
