@@ -15,7 +15,7 @@ Balıkesir Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Ya
 -  Akademik çalışmaların yanında stajlar ve farklı projelerle gerçek dünya deneyimi kazanmaya çalışıyorum.
 -  Bana ulaşmak isterseniz profildeki iletişim bilgilerinden yazabilirsiniz.
 
-![neural network banner](https://raw.githubusercontent.com/berfinhazar/berfinhazar/refs/heads/main/assets/neural-network.svg)
+![neural network banner](assets/neural-network.svg)
 
 ## Seçili Projeler
 
