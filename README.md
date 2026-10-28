@@ -21,6 +21,8 @@ Balıkesir Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Ya
 
 - [Spotify Clone](https://github.com/berfinhazar/Spotify-Clone) — Django API ve React arayüzüyle müzik oynatma, favoriler ve çalma listeleri.
 
+- [AI Günlük Bülten](https://github.com/berfinhazar/ai-news-and-jobs-automation) — Yapay zekâ haberlerini ve iş ilanlarını toplayıp Gmail üzerinden gönderen n8n iş akışı.
+
 ##  Diller & Teknolojiler
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
