@@ -17,13 +17,7 @@ Balıkesir Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Ya
 
 ![neural network banner](assets/neural-network.svg)
 
-## Seçili Projeler
 
-- [Kapalı Alan Navigasyon Sistemi](https://github.com/berfinhazar/indoor-navigation-system) — Kat planları ve telefon sensörleriyle bina içinde yönlendirme üzerine bitirme projesi.
-
-- [Spotify Clone](https://github.com/berfinhazar/Spotify-Clone) — Django API ve React arayüzüyle müzik oynatma, favoriler ve çalma listeleri.
-
-- [AI Günlük Bülten](https://github.com/berfinhazar/ai-news-and-jobs-automation) — Yapay zekâ haberlerini ve iş ilanlarını toplayıp Gmail üzerinden gönderen n8n iş akışı.
 
 ##  Diller & Teknolojiler
 
