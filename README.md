@@ -1,42 +1,88 @@
-<div align="center">
+<img src="assets/profile-header.svg" width="100%" alt="Berfin Hazar — Yapay zekâ ve makine öğrenmesi. Diffusion, bilgisayarlı görü ve dil modelleri." />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/berfin-hazar-8355502a6?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
-[![E-posta](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:berfinhazar05@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/berfin-hazar-8355502a6/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:berfinhazar05@gmail.com">E-posta</a> &nbsp; · &nbsp;
+  <a href="https://github.com/berfinhazar?tab=repositories">Tüm projeler</a>
+</p>
 
+## Merhaba, ben Berfin
 
-</div>
+Balıkesir Üniversitesi’nde Bilgisayar Mühendisliği öğrencisiyim. **Yapay zekâ ve makine öğrenmesi** üzerine çalışıyor, öğrendiklerimi uygulamalı projelerle geliştiriyorum.
 
-# Merhaba, ben Berfin 👋
+Özellikle **diffusion modelleri, görüntü işleme ve doğal dil işleme** ile ilgileniyorum. Bir yandan da dil modellerini ajanlar ve otomasyon iş akışlarıyla birleştiren uygulamalar geliştiriyorum.
 
-Balıkesir Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Yapay zekâ ve makine öğrenmesiyle ilgileniyorum. Bu alanlarda öğrendiklerimi projelerimde uyguluyorum.
+### Seçilmiş projeler
 
--  Yapay zeka, makine öğrenmesi ve özellikle derin öğrenme üzerine çalışıyorum. Son dönemde diffusion modelleri ve görüntü işleme üzerine yoğunlaşıyorum.
--  Python başta olmak üzere farklı programlama dilleri ve teknolojilerle projeler geliştiriyor, öğrendiklerimi uygulayarak ilerliyorum.
--  Akademik çalışmaların yanında stajlar ve farklı projelerle gerçek dünya deneyimi kazanmaya çalışıyorum.
--  Bana ulaşmak isterseniz profildeki iletişim bilgilerinden yazabilirsiniz.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![neural network banner](assets/neural-network.svg)
+**01 / GENERATIVE AI**
 
+#### [Cloud Diffusion](https://github.com/berfinhazar/Cloud-Diffusion)
 
+Uydu görüntülerinde fiziksel olarak tutarlı bulut ve gölge sentezini hedefleyen DiffusionSat tabanlı çalışma.
 
-##  Diller & Teknolojiler
+`Python` `PyTorch` `DiffusionSat`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
+**02 / NATURAL LANGUAGE PROCESSING**
 
-##  ML / DL Kütüphaneleri
+#### [Akademik Tez Sınıflandırma](https://github.com/berfinhazar/Classification-Project)
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+Türkçe akademik tezleri OCR ile metne dönüştüren; klasik makine öğrenmesi, BERTurk ve Bi-LSTM modellerini karşılaştıran proje.
 
-##  Araçlar
+`OCR` `BERTurk` `scikit-learn`
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GoogleColab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+**03 / AI AUTOMATION**
 
+#### [AI Günlük Bülten](https://github.com/berfinhazar/ai-news-and-jobs-automation)
 
+Yapay zekâ haberleri ve AI/ML iş ilanlarını toplayan, analiz eden ve günlük e-posta bültenine dönüştüren otomasyon.
+
+`n8n` `OpenAI API` `RSS`
+
+</td>
+<td width="50%" valign="top">
+
+**04 / COMPUTER VISION**
+
+#### [Gerçek Zamanlı Poz Analizi](https://github.com/berfinhazar/Poz-Analiz-Calismasi)
+
+Videodan squat sayımı ve diz açısına dayalı pozisyon analizi yapan bilgisayarlı görü uygulaması.
+
+`Python` `MediaPipe` `OpenCV`
+
+</td>
+</tr>
+</table>
+
+### Teknolojiler
+
+| Alan | Kullandıklarım |
+| :--- | :--- |
+| **Dil & veri** | Python · NumPy · Pandas |
+| **Makine öğrenmesi** | PyTorch · scikit-learn · OpenCV |
+| **LLM & otomasyon** | LangGraph · Langflow · n8n · Ollama |
+| **Geliştirme ortamı** | Git · Docker · Jupyter · Google Colab |
+
+### Şu sıralar
+
+- Diffusion modelleriyle görüntü üretimi ve uydu görüntüleri üzerine çalışıyorum.
+- [LangGraph](https://github.com/berfinhazar/langgraph-calismalari) ve [Langflow](https://github.com/berfinhazar/langflow-calisma-projeleri) ile ajanlar, RAG ve otomasyon akışları geliştiriyorum.
+- Veri analizi ve modelleme çalışmalarımı [makine öğrenmesi projelerimde](https://github.com/berfinhazar/ML_Space_Objects_Assignment) uyguluyorum.
+
+---
+
+<p align="center">
+  Yapay zekâ projeleri ve fikir alışverişi için<br/>
+  <a href="https://www.linkedin.com/in/berfin-hazar-8355502a6/"><strong>LinkedIn üzerinden iletişime geçebilirsin ↗</strong></a>
+</p>
