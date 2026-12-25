@@ -1,0 +1,65 @@
+name: Update 3D contribution landscape
+
+on:
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/profile-3d-settings.json
+      - .github/workflows/profile-3d.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-3d-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.repository == 'berfinhazar/berfinhazar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v5
+
+      - name: Generate light and dark 3D landscapes
+        # Pinned to the upstream commit reviewed during setup (Node 24 runtime).
+        uses: yoshi389111/github-profile-3d-contrib@e235d118909be71eb7edb05482a3de4e76156df3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-settings.json
+
+      - name: Validate generated images
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          for theme in ('dark', 'light'):
+              path = Path(f'profile-3d-contrib/profile-{theme}.svg')
+              assert path.stat().st_size > 1000, f'Empty or missing image: {path}'
+              assert ET.parse(path).getroot().tag == '{http://www.w3.org/2000/svg}svg'
+          PY
+
+      - name: Publish updated landscapes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib/profile-dark.svg profile-3d-contrib/profile-light.svg
+          if git diff --cached --quiet; then
+            echo "Contribution landscapes are already up to date."
+            exit 0
+          fi
+          git commit -m "chore: refresh 3D contribution landscapes"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+          done
+          exit 1

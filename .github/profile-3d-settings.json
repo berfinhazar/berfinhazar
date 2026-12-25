@@ -1,0 +1,36 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-dark.svg",
+    "backgroundColor": "#0b1020",
+    "foregroundColor": "#e6e9f5",
+    "strongColor": "#b6a0ff",
+    "weakColor": "#9aa8c5",
+    "radarColor": "#60dfd1",
+    "growingAnimation": true,
+    "contribColors": [
+      "#1c2540",
+      "#4a437b",
+      "#7763b2",
+      "#a88aeb",
+      "#60dfd1"
+    ]
+  },
+  {
+    "type": "normal",
+    "fileName": "profile-light.svg",
+    "backgroundColor": "#f5f3ff",
+    "foregroundColor": "#20213d",
+    "strongColor": "#7053ce",
+    "weakColor": "#616d87",
+    "radarColor": "#00877b",
+    "growingAnimation": true,
+    "contribColors": [
+      "#e7e4f2",
+      "#c9b9f2",
+      "#a38bda",
+      "#8063c4",
+      "#00877b"
+    ]
+  }
+]
