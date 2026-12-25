@@ -1,85 +1,83 @@
 <div align="center">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="assets/hero-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Berfin Hazar — Computer Engineering at Balıkesir University. AI, computer vision and generative models.">
-  </picture>
 
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1100&amp;color=9D7FE8&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=48&amp;lines=Exploring+diffusion+models;Building+with+computer+vision;Turning+data+into+working+systems;Learning+through+experimentation" width="100%" alt="Exploring diffusion models. Building with computer vision. Turning data into working systems. Learning through experimentation."></a>
+<a href="https://github.com/berfinhazar"><img src="assets/language-tr-active.svg" width="146" height="42" alt="Türkçe"></a>
+<a href="https://github.com/berfinhazar/blob/main/README.en.md"><img src="assets/language-en-idle.svg" width="146" height="42" alt="English"></a>
 
-  <a href="https://www.linkedin.com/in/berfin-hazar-8355502a6/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-8B72CF?style=for-the-badge&amp;labelColor=171C30" alt="Connect on LinkedIn"></a>
-  <a href="mailto:berfinhazar05@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-39B7A8?style=for-the-badge&amp;labelColor=171C30" alt="Email Berfin Hazar"></a>
-  <a href="https://github.com/berfinhazar?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore_my_work-8B72CF?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=171C30" alt="Explore my repositories"></a>
+<br><br>
 
-  <br><br>
-  <a href="#about">About</a> · <a href="#selected-work">Selected work</a> · <a href="#toolkit">Toolkit</a> · <a href="#contribution-landscape">3D contributions</a>
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cover-tr-dark-mobile.svg">
+<source media="(max-width: 600px)" srcset="assets/cover-tr-light-mobile.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/cover-tr-dark.svg">
+<img src="assets/cover-tr-light.svg" width="100%" alt="Berfin Hazar — YAPAY ZEKÂ & YAZILIM GELİŞTİRME">
+</picture>
+
+<a href="#hakkımda"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=17&amp;duration=3200&amp;pause=1200&amp;color=CF794C&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=45&amp;lines=Diffusion+modellerini+ke%C5%9Ffediyorum%3BG%C3%B6r%C3%BCnt%C3%BC+i%C5%9Fleme+%C3%BCzerine+%C3%A7al%C4%B1%C5%9F%C4%B1yorum%3BYapay+zek%C3%A2+ajanlar%C4%B1+geli%C5%9Ftiriyorum%3BFikirleri+%C3%A7al%C4%B1%C5%9Fan+sistemlere+d%C3%B6n%C3%BC%C5%9Ft%C3%BCr%C3%BCyorum" width="100%" alt="Diffusion modellerini keşfediyorum · Görüntü işleme üzerine çalışıyorum · Yapay zekâ ajanları geliştiriyorum · Fikirleri çalışan sistemlere dönüştürüyorum"></a>
+
+<a href="https://www.linkedin.com/in/berfin-hazar-8355502a6/"><img src="https://img.shields.io/badge/LinkedIn-Bağlantı_kuralım-CF794C?style=for-the-badge&amp;labelColor=242B24" alt="Bağlantı kuralım"></a>
+<a href="mailto:berfinhazar05@gmail.com"><img src="https://img.shields.io/badge/E--posta-Merhaba_de-CF794C?style=for-the-badge&amp;labelColor=242B24" alt="Merhaba de"></a>
+<a href="https://github.com/berfinhazar?tab=repositories"><img src="https://img.shields.io/badge/Projeler-Projelerimi_keşfet-CF794C?style=for-the-badge&amp;labelColor=242B24" alt="Projelerimi keşfet"></a>
+
+<br><br>
+<a href="#hakkımda">Hakkımda</a> · <a href="#seçilmiş-projeler">Seçilmiş projeler</a> · <a href="#teknolojiler">Teknolojiler</a> · <a href="#katkı-şehrim">Katkı şehrim</a>
 </div>
 
-<br>
 
-## About
+## Hakkımda
 
-Hi, I'm **Berfin** — a final-year **Computer Engineering student at Balıkesir University**. I explore how machine learning can turn complex data into useful systems, with a particular interest in **deep learning, computer vision and diffusion models**.
+Merhaba, ben **Berfin**. **Balıkesir Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim.** Yapay zekâ ve makine öğrenmesiyle ilgileniyor; özellikle **derin öğrenme, görüntü işleme ve diffusion modelleri** üzerine çalışıyorum.
 
-My projects range from academic text classification and real-time vision to AI agents and full-stack applications. I learn by building, testing ideas and making the results understandable.
+Akademik metinlerden uydu görüntülerine, yapay zekâ ajanlarından web uygulamalarına uzanan projeler geliştiriyorum. Öğrendiklerimi uygulayarak ve sonuçları değerlendirerek ilerliyorum.
 
-| Research interests | Applied engineering |
+
+| Araştırma odağım | Uygulama alanlarım |
 | :--- | :--- |
-| **Generative models** · Diffusion-based cloud and shadow synthesis for satellite imagery | **AI agents & automation** · LangGraph workflows, RAG experiments and n8n integrations |
-| **Computer vision** · CNN-based recognition and pose analysis | **Software systems** · REST APIs, web applications and indoor navigation |
+| **Üretken modeller** · Uydu görüntülerinde bulut ve gölge sentezi | **Yapay zekâ ajanları** · LangGraph, RAG ve otomasyon |
+| **Görüntü işleme** · CNN ile tanıma ve poz analizi | **Yazılım geliştirme** · REST API, web ve kapalı alan navigasyonu |
 
-<details>
-<summary><b>Türkçe · Kısaca ben</b></summary>
 
-Balıkesir Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Yapay zekâ, makine öğrenmesi ve özellikle derin öğrenme üzerine çalışıyorum. Son dönemde diffusion modelleri ve görüntü işleme üzerine yoğunlaşıyorum. Öğrendiklerimi akademik çalışmalar, stajlar ve uygulamalı projelerle geliştiriyorum.
-
-</details>
-
-<br>
-
-## Selected work
+## Seçilmiş projeler
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 / Generative vision
+### 01 / Üretken görüntü modelleri
 **[Cloud Diffusion ↗](https://github.com/berfinhazar/Cloud-Diffusion)**
 
-A DiffusionSat-based project exploring physically consistent cloud and shadow synthesis in satellite imagery, conditioned on solar geometry.
+Güneş geometrisine göre fiziksel olarak tutarlı bulut ve gölge sentezini araştıran DiffusionSat tabanlı çalışma.
 
 `Python` `PyTorch` `DiffusionSat`
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / Agent workflows
+### 02 / Yapay zekâ ajanları
 **[Readme Loop ↗](https://github.com/berfinhazar/readme-loop)**
 
-A LangGraph workflow that detects README drift and potential secret exposure, proposes focused fixes and evaluates its revisions.
+README tutarsızlıklarını ve olası gizli bilgi sızıntılarını tespit eden, düzeltme önerilerini yeniden değerlendiren LangGraph iş akışı.
 
-`Python` `LangGraph` `Developer tooling`
+`Python` `LangGraph`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03 / Natural language processing
-**[Academic Text Classification ↗](https://github.com/berfinhazar/Classification-Project)**
+### 03 / Doğal dil işleme
+**[Akademik Metin Sınıflandırma ↗](https://github.com/berfinhazar/Classification-Project)**
 
-Automatic classification of closely related Turkish academic theses using OCR, BERTurk and Bi-LSTM.
+Yakın disiplinli Türkçe tezlerin OCR, BERTurk ve Bi-LSTM ile otomatik sınıflandırılması.
 
-`Deep learning` `BERTurk` `OCR`
+`BERTurk` `Bi-LSTM` `OCR`
 
 </td>
 <td width="50%" valign="top">
 
-### 04 / Applied automation
+### 04 / Uygulamalı otomasyon
 **[AI News & Jobs Automation ↗](https://github.com/berfinhazar/ai-news-and-jobs-automation)**
 
-An n8n workflow that collects AI news and AI/ML job listings, analyzes them with AI and prepares a daily email newsletter.
+Yapay zekâ haberlerini ve AI/ML iş ilanlarını toplayan, analiz eden ve günlük e-posta bülteni hazırlayan n8n otomasyonu.
 
 `n8n` `LLMs` `Automation`
 
@@ -88,20 +86,20 @@ An n8n workflow that collects AI news and AI/ML job listings, analyzes them with
 <tr>
 <td width="50%" valign="top">
 
-### 05 / Graduation project
-**[Indoor Navigation System ↗](https://github.com/berfinhazar/indoor-navigation-system)**
+### 05 / Bitirme projesi
+**[Kapalı Alan Navigasyonu ↗](https://github.com/berfinhazar/indoor-navigation-system)**
 
-Indoor navigation using floor plans and phone sensors, designed to work without additional hardware.
+Kat planları ve telefon sensörleriyle, ek donanım gerektirmeden kapalı alanlarda yön bulmayı amaçlayan bitirme projesi.
 
-`Python` `Navigation` `Phone sensors`
+`Python` `Navigation`
 
 </td>
 <td width="50%" valign="top">
 
-### 06 / Full-stack development
+### 06 / Web uygulamaları
 **[Spotify Clone ↗](https://github.com/berfinhazar/Spotify-Clone)**
 
-An internship project with a Django REST backend and React frontend: authentication, search, playlists, favorites and a player interface.
+Django REST ve React ile kimlik doğrulama, arama, çalma listeleri, favoriler ve oynatıcı arayüzü içeren staj projesi.
 
 `Django REST` `React` `Docker`
 
@@ -110,68 +108,61 @@ An internship project with a Django REST backend and React frontend: authenticat
 </table>
 
 <details>
-<summary><b>More experiments & learning projects</b></summary>
+<summary><b>Diğer çalışmalarım</b></summary>
 
-- **[Real-Time Digit Recognition](https://github.com/berfinhazar/CNN-ile-Gercek-Zamanli-Rakam-Tanima)** — webcam-based digit recognition with a CNN trained on MNIST.
-- **[Pose Analysis](https://github.com/berfinhazar/Poz-Analiz-Calismasi)** — squat counting and knee-angle analysis using MediaPipe and OpenCV.
-- **[Academic Text Clustering](https://github.com/berfinhazar/Clustering-Project)** — semantic clustering with an autoencoder and K-Means.
-- **[Data & AI Bootcamp](https://github.com/berfinhazar/data-ai-bootcamp)** — large-scale analysis of Hacker News discussions with NLP and predictive modeling.
-- **[LangGraph Studies](https://github.com/berfinhazar/langgraph-calismalari)** — hands-on AI agent and workflow experiments.
-- **[BAÜN Internship System](https://github.com/berfinhazar/baun-staj-sistemi)** — AI-assisted internship document checks, tracking, summarization and Q&A.
+- [Gerçek zamanlı rakam tanıma](https://github.com/berfinhazar/CNN-ile-Gercek-Zamanli-Rakam-Tanima)
+- [MediaPipe ve OpenCV ile poz analizi](https://github.com/berfinhazar/Poz-Analiz-Calismasi)
+- [Akademik metinlerde anlamsal kümeleme](https://github.com/berfinhazar/Clustering-Project)
+- [Hacker News üzerinde veri analizi ve NLP](https://github.com/berfinhazar/data-ai-bootcamp)
+- [LangGraph ile ajan ve iş akışı çalışmaları](https://github.com/berfinhazar/langgraph-calismalari)
+- [Yapay zekâ destekli staj yönetim sistemi](https://github.com/berfinhazar/baun-staj-sistemi)
 
 </details>
 
-<br>
+## Teknolojiler
 
-## Toolkit
+**Diller ve uygulama geliştirme**
 
-**Languages & application development**
+![Python](https://img.shields.io/badge/Python-242B24?style=for-the-badge&logo=python&logoColor=E8C4A2)
+![TypeScript](https://img.shields.io/badge/TypeScript-242B24?style=for-the-badge&logo=typescript&logoColor=E8C4A2)
+![JavaScript](https://img.shields.io/badge/JavaScript-242B24?style=for-the-badge&logo=javascript&logoColor=E8C4A2)
+![React](https://img.shields.io/badge/React-242B24?style=for-the-badge&logo=react&logoColor=E8C4A2)
+![Django](https://img.shields.io/badge/Django-242B24?style=for-the-badge&logo=django&logoColor=E8C4A2)
 
-![Python](https://img.shields.io/badge/Python-171C30?style=for-the-badge&logo=python&logoColor=FFD76D)
-![TypeScript](https://img.shields.io/badge/TypeScript-171C30?style=for-the-badge&logo=typescript&logoColor=80B4FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-171C30?style=for-the-badge&logo=javascript&logoColor=FFD76D)
-![React](https://img.shields.io/badge/React-171C30?style=for-the-badge&logo=react&logoColor=60DFD1)
-![Django](https://img.shields.io/badge/Django-171C30?style=for-the-badge&logo=django&logoColor=60DFD1)
+**Makine öğrenmesi ve veri**
 
-**Machine learning & data**
+![PyTorch](https://img.shields.io/badge/PyTorch-242B24?style=for-the-badge&logo=pytorch&logoColor=E8C4A2)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-242B24?style=for-the-badge&logo=scikitlearn&logoColor=E8C4A2)
+![OpenCV](https://img.shields.io/badge/OpenCV-242B24?style=for-the-badge&logo=opencv&logoColor=E8C4A2)
+![NumPy](https://img.shields.io/badge/NumPy-242B24?style=for-the-badge&logo=numpy&logoColor=E8C4A2)
+![Pandas](https://img.shields.io/badge/Pandas-242B24?style=for-the-badge&logo=pandas&logoColor=E8C4A2)
 
-![PyTorch](https://img.shields.io/badge/PyTorch-171C30?style=for-the-badge&logo=pytorch&logoColor=FF9D87)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-171C30?style=for-the-badge&logo=scikitlearn&logoColor=FFCA85)
-![OpenCV](https://img.shields.io/badge/OpenCV-171C30?style=for-the-badge&logo=opencv&logoColor=60DFD1)
-![NumPy](https://img.shields.io/badge/NumPy-171C30?style=for-the-badge&logo=numpy&logoColor=80B4FF)
-![Pandas](https://img.shields.io/badge/Pandas-171C30?style=for-the-badge&logo=pandas&logoColor=B6A0FF)
+**Ajanlar, otomasyon ve araçlar**
 
-**Agents, workflows & tools**
+![LangGraph](https://img.shields.io/badge/LangGraph-242B24?style=for-the-badge&logo=langgraph&logoColor=E8C4A2)
+![n8n](https://img.shields.io/badge/n8n-242B24?style=for-the-badge&logo=n8n&logoColor=E8C4A2)
+![Ollama](https://img.shields.io/badge/Ollama-242B24?style=for-the-badge&logo=ollama&logoColor=E8C4A2)
+![Docker](https://img.shields.io/badge/Docker-242B24?style=for-the-badge&logo=docker&logoColor=E8C4A2)
+![Git](https://img.shields.io/badge/Git-242B24?style=for-the-badge&logo=git&logoColor=E8C4A2)
+![Jupyter](https://img.shields.io/badge/Jupyter-242B24?style=for-the-badge&logo=jupyter&logoColor=E8C4A2)
 
-![LangGraph](https://img.shields.io/badge/LangGraph-171C30?style=for-the-badge&logo=langgraph&logoColor=60DFD1)
-![n8n](https://img.shields.io/badge/n8n-171C30?style=for-the-badge&logo=n8n&logoColor=FF9DAD)
-![Ollama](https://img.shields.io/badge/Ollama-171C30?style=for-the-badge&logo=ollama&logoColor=E6E9F5)
-![Docker](https://img.shields.io/badge/Docker-171C30?style=for-the-badge&logo=docker&logoColor=80B4FF)
-![Git](https://img.shields.io/badge/Git-171C30?style=for-the-badge&logo=git&logoColor=FF9D87)
-![Jupyter](https://img.shields.io/badge/Jupyter-171C30?style=for-the-badge&logo=jupyter&logoColor=FFCA85)
+## Katkı şehrim
 
-<br>
-
-## Contribution landscape
-
-A year of learning and building, in three dimensions.
+Her katkı bir kat daha. Son bir yıllık GitHub aktivitemin üç boyutlu şehir görünümü.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-dark.svg">
-  <img src="profile-3d-contrib/profile-light.svg" width="100%" alt="Berfin Hazar's actual GitHub contributions over the past year, shown as an animated 3D landscape with language and activity breakdowns.">
+<source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/skyline-tr-dark.svg">
+<img src="profile-3d-contrib/skyline-tr-light.svg" width="100%" alt="Her katkı bir kat daha. Son bir yıllık GitHub aktivitemin üç boyutlu şehir görünümü.">
 </picture>
 
-<p align="center">
-  <sub>Generated from my GitHub activity · refreshed daily with <a href="https://github.com/yoshi389111/github-profile-3d-contrib">GitHub Profile 3D Contrib</a></sub>
-</p>
-
+<p align="center"><sub>Gerçek GitHub verilerimden üretilir · Her gün otomatik güncellenir · <a href="https://github.com/yoshi389111/github-profile-3d-contrib">GitHub Profile 3D Contrib</a></sub></p>
 <br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-    <img src="assets/footer-light.svg" width="100%" alt="Let's turn ideas into something useful. Learn, experiment, build, repeat.">
-  </picture>
-  <br><br>
-  <a href="mailto:berfinhazar05@gmail.com">berfinhazar05@gmail.com</a> · <a href="https://www.linkedin.com/in/berfin-hazar-8355502a6/">LinkedIn</a>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/closing-tr-dark.svg">
+<img src="assets/closing-tr-light.svg" width="100%" alt="Bir fikri birlikte hayata geçirelim.">
+</picture>
+<br><br>
+<a href="mailto:berfinhazar05@gmail.com">berfinhazar05@gmail.com</a> · <a href="https://www.linkedin.com/in/berfin-hazar-8355502a6/">LinkedIn</a>
 </div>
