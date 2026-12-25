@@ -1,8 +1,3 @@
-<p align="right">
-<a href="https://github.com/berfinhazar"><img src="assets/language-tr-active.svg" width="90" height="28" alt="Türkçe"></a>
-<a href="https://github.com/berfinhazar/blob/main/README.en.md"><img src="assets/language-en-idle.svg" width="90" height="28" alt="English"></a>
-</p>
-
 <h1 align="center">Merhaba, ben Berfin 👋</h1>
 
 <p align="center">
