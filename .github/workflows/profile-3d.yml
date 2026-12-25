@@ -43,7 +43,7 @@ jobs:
           from pathlib import Path
           for lang in ('tr', 'en'):
               for theme in ('dark', 'light'):
-                  path = Path(f'profile-3d-contrib/skyline-{lang}-{theme}.svg')
+                  path = Path(f'profile-3d-contrib/activity-{lang}-{theme}.svg')
                   assert path.stat().st_size > 1000, f'Empty or missing image: {path}'
                   assert ET.parse(path).getroot().tag == '{http://www.w3.org/2000/svg}svg'
           PY
@@ -52,7 +52,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib/skyline-*.svg
+          git add profile-3d-contrib/activity-*.svg
           if git diff --cached --quiet; then
             echo "Contribution landscapes are already up to date."
             exit 0
